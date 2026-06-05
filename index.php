@@ -213,6 +213,6 @@ $articles = $stmt->fetchAll();
 
 </div>
 
-<footer>&copy; <?= date('Y') ?> MonBlog — Tous droits réservés</footer>
+<footer>&copy; <?= date('Y') ?> MonBlogg — Tous droits réservés</footer>
 </body>
 </html>
