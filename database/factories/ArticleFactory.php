@@ -20,7 +20,7 @@ class ArticleFactory extends Factory
         return [
             'titre' => fake()->sentence(),
             'contenu' => fake()->paragraph(),
-            'image' => fake()->imageUrl(),
+            'image' => null,
             'date_creation' => fake()->date(),
         ];
     }

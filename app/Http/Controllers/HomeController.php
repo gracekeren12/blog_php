@@ -12,6 +12,6 @@ class HomeController extends Controller
             ->orderByDesc('date_creation')
             ->get();
 
-        return view('welcome', compact('articles'));
+        return view('index', compact('articles'));
     }
 }
